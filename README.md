@@ -8,8 +8,7 @@ Page web vitrine statique inspirée de l'univers **Burger King**, conçue entiè
 ## 📸 Aperçu du projet
 
 <div align="center">
-  <!-- Remplacez le lien ci-dessous par l'adresse de votre image d'aperçu une fois poussée sur GitHub (avec ?raw=true) -->
-  <img src="./images/Accueil.png" alt="Aperçu de E-shop - Application E-Commerce" width="100%" />
+  <img src="./images/Accueil.png" alt="Aperçu du site Burger King" width="100%" />
 </div>
 
 ---
