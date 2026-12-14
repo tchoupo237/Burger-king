@@ -5,14 +5,6 @@ Page web vitrine statique inspirée de l'univers **Burger King**, conçue entiè
 
 ---
 
-## 📸 Aperçu du projet
-
-<div align="center">
-  <img src="./images/Accueil.png" alt="Aperçu du site Burger King" width="100%" />
-</div>
-
----
-
 ## ✨ Fonctionnalités & Sections
 
 - **En-tête & Navigation** : Barre de navigation claire avec logo, liens d'accès rapide et boutons d'action.
